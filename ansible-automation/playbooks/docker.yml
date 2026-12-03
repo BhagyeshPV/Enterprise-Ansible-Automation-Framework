@@ -1,0 +1,7 @@
+---
+- name: Docker Configuration
+  hosts: all
+  become: true
+
+  roles:
+    - docker

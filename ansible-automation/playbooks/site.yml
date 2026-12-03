@@ -1,0 +1,23 @@
+---
+- name: Common Configuration
+  hosts: all
+  become: true
+
+  roles:
+    - common
+
+- name: Application Servers
+  hosts: application
+  become: true
+
+  roles:
+    - docker
+    - nginx
+    - application
+
+- name: Monitoring Servers
+  hosts: monitoring
+  become: true
+
+  roles:
+    - monitoring
