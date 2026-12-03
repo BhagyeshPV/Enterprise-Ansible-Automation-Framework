@@ -7,7 +7,7 @@
     - common
 
 - name: Application Servers
-  hosts: application
+  hosts: app
   become: true
 
   roles:
@@ -16,7 +16,7 @@
     - application
 
 - name: Monitoring Servers
-  hosts: monitoring
+  hosts: mon
   become: true
 
   roles:
